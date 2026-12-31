@@ -1,0 +1,111 @@
+.products-section {
+  background: linear-gradient(180deg, #0b120e 0%, #0e1812 50%, #0b120e 100%);
+}
+
+/* Filter Pills */
+.filter-pill-btn {
+  padding: 0.58rem 1.25rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  background: rgba(18, 28, 22, 0.58);
+  color: var(--cream-soft);
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.28s var(--ease-smooth);
+}
+
+.filter-pill-btn:hover {
+  border-color: rgba(237, 176, 98, 0.45);
+  color: var(--chai-gold);
+}
+
+.filter-pill-btn.active {
+  background: #e9e1d3;
+  border-color: #e9e1d3;
+  color: #101913;
+  font-weight: 600;
+}
+
+/* Menu Board Section */
+.menu-board-section {
+  background: radial-gradient(circle at 50% 0%, rgba(44, 62, 49, 0.22), #0b120e 65%);
+}
+
+.menu-card {
+  height: 100%;
+  padding: 2.2rem 2rem;
+  border-radius: 24px;
+  background: rgba(15, 24, 19, 0.8);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-deep);
+}
+
+.menu-card-header {
+  padding-bottom: 1.15rem;
+  margin-bottom: 1.35rem;
+  border-bottom: 1px solid rgba(237, 176, 98, 0.24);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.menu-card-header h3 {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  color: var(--cream);
+  margin: 0;
+}
+
+.menu-card-header span {
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--chai-gold);
+}
+
+.menu-item-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.menu-item-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.menu-item-row strong {
+  display: block;
+  font-size: 0.96rem;
+  font-weight: 500;
+  color: var(--cream);
+}
+
+.menu-item-row p {
+  margin: 0.18rem 0 0;
+  font-size: 0.8rem;
+  color: var(--cream-muted);
+}
+
+.menu-item-dots {
+  flex: 1;
+  min-width: 24px;
+  border-bottom: 1px dotted rgba(244, 237, 225, 0.24);
+  margin-top: 0.75rem;
+}
+
+.menu-item-price {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--chai-gold);
+  white-space: nowrap;
+}

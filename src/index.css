@@ -1,0 +1,248 @@
+/* ============================================================
+   Orū Tea — Global Design Tokens & Base Styles
+   Inspired by misty Nilgiri / Munnar hills & classic tea kadai
+   ============================================================ */
+
+:root {
+  --bg-obsidian: #0b120e;
+  --bg-forest: #111b15;
+  --bg-pine: #17241d;
+  --bg-mist-card: rgba(20, 31, 25, 0.72);
+  --bg-glass: rgba(13, 21, 17, 0.56);
+
+  --border-subtle: rgba(235, 226, 209, 0.14);
+  --border-warm: rgba(212, 146, 70, 0.36);
+
+  --cream: #f4ede1;
+  --cream-soft: #e2d8c7;
+  --cream-muted: #a6afa5;
+  --sage: #7a8d7e;
+  --leaf-green: #4e7d4f;
+  --chai-amber: #d4883a;
+  --chai-gold: #edb062;
+  --chai-deep: #8f4e1d;
+
+  --font-display: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+  --font-editorial: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --shadow-deep: 0 24px 60px rgba(0, 0, 0, 0.45);
+  --shadow-glow: 0 0 40px rgba(212, 136, 58, 0.18);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-obsidian);
+  color: var(--cream);
+  font-family: var(--font-sans);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-obsidian);
+  color: var(--cream);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: rgba(212, 136, 58, 0.35);
+  color: var(--cream);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a100c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2b3c32;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--chai-amber);
+}
+
+/* Shared Section Utility Classes */
+.eyebrow-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--cream-muted);
+}
+
+.eyebrow-label::before {
+  content: '';
+  display: inline-block;
+  width: 24px;
+  height: 1px;
+  background: var(--chai-gold);
+  opacity: 0.8;
+}
+
+.section-heading {
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 4vw, 3.35rem);
+  line-height: 1.1;
+  color: var(--cream);
+  margin: 0.6rem 0 1rem;
+}
+
+.section-heading em {
+  font-style: italic;
+  color: var(--cream-soft);
+}
+
+.section-subtitle {
+  color: var(--cream-muted);
+  font-size: 0.98rem;
+  line-height: 1.75;
+  max-width: 580px;
+}
+
+/* Shared Cream Pill & Outlined Buttons */
+.btn-cream-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  background: #e9e1d3;
+  color: #121b15;
+  border: 1px solid #e9e1d3;
+  border-radius: 999px;
+  padding: 0.82rem 1.9rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.3s var(--ease-smooth), background-color 0.3s var(--ease-smooth),
+    box-shadow 0.3s var(--ease-smooth), color 0.3s var(--ease-smooth);
+}
+
+.btn-cream-pill:hover {
+  background: #fff7ea;
+  border-color: #fff7ea;
+  color: #0b120e;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(244, 237, 225, 0.22);
+}
+
+.btn-outline-cream {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  background: rgba(15, 23, 19, 0.35);
+  backdrop-filter: blur(8px);
+  color: var(--cream);
+  border: 1px solid rgba(244, 237, 225, 0.38);
+  border-radius: 999px;
+  padding: 0.82rem 1.85rem;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.3s var(--ease-smooth), background-color 0.3s var(--ease-smooth),
+    border-color 0.3s var(--ease-smooth), color 0.3s var(--ease-smooth);
+}
+
+.btn-outline-cream:hover {
+  background: rgba(244, 237, 225, 0.12);
+  border-color: var(--chai-gold);
+  color: var(--chai-gold);
+  transform: translateY(-2px);
+}
+
+/* Global Toast Notification */
+.oru-toast {
+  position: fixed;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1200;
+  background: rgba(18, 29, 23, 0.94);
+  backdrop-filter: blur(14px);
+  border: 1px solid var(--border-warm);
+  color: var(--cream);
+  padding: 0.78rem 1.45rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.55);
+  animation: toastSlideUp 0.35s var(--ease-smooth);
+}
+
+.oru-toast i {
+  color: var(--chai-gold);
+}
+
+@keyframes toastSlideUp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 18px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+/* Scroll Reveal Helper */
+.reveal-fade {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.8s var(--ease-smooth), transform 0.8s var(--ease-smooth);
+}
+
+.reveal-fade.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
